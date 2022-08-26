@@ -89,7 +89,7 @@ The above partial examples show the five different color formats accepted.  The 
 ```
 As of Legendary Tooltips 1.3, colors are now organized in a more compact form, with one line per border.  Up to four colors can be specified in each list, which represents the border start color, border end color, background start color, and background end color.  Any colors not specified will be replaced with a default automatic color.
 
-As of 1.3, the Prism library is used to handle all color definitions, so detailed information can be found on [the Prism documentation wiki](https://github.com/AHilyard/Prism/wiki/Prism-Documentation). In addition to the available definitions provided by Prism, you can also specify "auto", which will automatically grab matching colors from the border image to provide a nice-looking tooltip.
+As of 1.3, the Prism library is used to handle all color definitions, so detailed information can be found on [the Prism documentation wiki](https://github.com/AHilyard/Prism/wiki/Prism-Documentation#color-format-options). In addition to the available definitions provided by Prism, you can also specify "auto", which will automatically grab matching colors from the border image to provide a nice-looking tooltip.
 </details>
 
 ### Minecraft Colors
