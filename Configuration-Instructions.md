@@ -8,7 +8,7 @@ If you'd rather just use a standard configuration that works well with vanilla a
 These versions have configuration built-in so you don't need to change anything for it to work.
 
 ### I want more control!
-For additional customization of which items have which borders, you'll need to edit the config file. The config file is located in your minecraft "config" directory, which is next to the "mods" directory where you've installed Legendary Tooltips.  Within this directory you will find a file with "legendarytooltips" in the name, for example `legendarytooltips-common.toml` for all recent versions.  
+For additional customization of which items have which borders, you'll need to edit the config file (I recommend you **not** use a noconfig version of Eclectic Trove, as it will apply _before_ changes in the config file, and likely cause confusion). The config file is located in your minecraft "config" directory, which is next to the "mods" directory where you've installed Legendary Tooltips.  Within this directory you will find a file with "legendarytooltips" in the name, for example `legendarytooltips-common.toml` for all recent versions.  
 You will need to use a text editor to modify this file--if you don't know what to use, Notepad is included on Windows and works well.  Open the file with your text editor and then read the following section to understand how to configure:
 
 There are many options available for setting up which custom borders (also called frames) apply to which items.  Follow these steps:
