@@ -51,22 +51,22 @@ It will also apply border 3 to any items with "nether" or "Nether" in the name (
   <summary><b>Legendary Tooltips versions before 1.3.0</b></summary>
 
 ```toml
-	[client.colors]
-		level0_start_color = 0x996922
-		level0_end_color = 0x5A3A1D
-		level0_bg_color = 0xF0160A00
-		level1_start_color = "#996922"
-		level1_end_color = "#5A3A1D"
-		level1_bg_color = "#F0160A00"
-		level2_start_color = -6723294
-		level2_end_color = -10864099
-		level2_bg_color = -266991104
-		level3_start_color = 4288244002
-		level3_end_color = 4284103197
-		level3_bg_color = 4027976192
-		level4_start_color = "red"
-		level4_end_color = "dark_red"
-		level4_bg_color = "black"
+[client.colors]
+	level0_start_color = 0x996922
+	level0_end_color = 0x5A3A1D
+	level0_bg_color = 0xF0160A00
+	level1_start_color = "#996922"
+	level1_end_color = "#5A3A1D"
+	level1_bg_color = "#F0160A00"
+	level2_start_color = -6723294
+	level2_end_color = -10864099
+	level2_bg_color = -266991104
+	level3_start_color = 4288244002
+	level3_end_color = 4284103197
+	level3_bg_color = 4027976192
+	level4_start_color = "red"
+	level4_end_color = "dark_red"
+	level4_bg_color = "black"
 ```
 The above partial examples show the five different color formats accepted.  The first four borders (border 0 - 3) are all different representations of the same colors.  The colors used for border 4 are different, and show some of the accepted color names.  The colors accepted for this format are all the built-in Minecraft colors (see below for reference).
 
@@ -76,18 +76,20 @@ The above partial examples show the five different color formats accepted.  The 
   <summary><b>Legendary Tooltips versions 1.3.0+</b></summary>
 
 ```toml
-	[client.colors]
-		level0_colors = [0x996922, 0x5A3A1D, 0xF0160A00, 0xF0160A00]
-		level1_colors = ["#996922", "#5A3A1D", "#F0160A00", "#F0160A00"]
-		level2_colors = [-6723294, -10864099, -266991104, -266991104]
-		level3_colors = [4288244002, 4284103197, 4027976192, 4027976192]
-		level4_colors = ["red", "dark_red", "black", "black"]
-		level5_colors = ["chartreuse", "darkorange", "deeppink", "transparent"]
-		level6_colors = ["red+h15", "saddlebrown-v20+s5", "aqua=a220", "turquoise=a235-v20"]
-		level7_colors = ["10_black_gold_orange", "10_orange_black_gold", "20_red_green", "20_red-v20_green-v25"]
-		level8_colors = ["auto", "auto", "auto", "auto"]
+[client.colors]
+	level0_colors = [0x996922, 0x5A3A1D, 0xF0160A00, 0xF0160A00]
+	level1_colors = ["#996922", "#5A3A1D", "#F0160A00", "#F0160A00"]
+	level2_colors = [-6723294, -10864099, -266991104, -266991104]
+	level3_colors = [4288244002, 4284103197, 4027976192, 4027976192]
+	level4_colors = ["red", "dark_red", "black", "black"]
+	level5_colors = ["chartreuse", "darkorange", "deeppink", "transparent"]
+	level6_colors = ["red+h15", "saddlebrown-v20+s5", "aqua=a220", "turquoise=a235-v20"]
+	level7_colors = ["10_black_gold_orange", "10_orange_black_gold", "20_red_green", "20_red-v20_green-v25"]
+	level8_colors = ["auto", "auto", "auto", "auto"]
 ```
-As of Legendary Tooltips 1.3, colors are now organized in a more compact form, with one line per border.  Up to four colors can be specified in each list, which represents the border start color, border end color, background start color, and background end color.  Any colors not specified will be replaced with a default automatic color.  As of 1.3, the Prism library is used to handle all color definitions, so detailed information can be found on [the Prism documentation wiki](https://github.com/AHilyard/Prism/wiki/Prism-Documentation). In addition to the available definitions provided by Prism, you can also specify "auto", which will automatically grab matching colors from the border image to provide a nice-looking tooltip.
+As of Legendary Tooltips 1.3, colors are now organized in a more compact form, with one line per border.  Up to four colors can be specified in each list, which represents the border start color, border end color, background start color, and background end color.  Any colors not specified will be replaced with a default automatic color.
+
+As of 1.3, the Prism library is used to handle all color definitions, so detailed information can be found on [the Prism documentation wiki](https://github.com/AHilyard/Prism/wiki/Prism-Documentation). In addition to the available definitions provided by Prism, you can also specify "auto", which will automatically grab matching colors from the border image to provide a nice-looking tooltip.
 </details>
 
 ### Minecraft Colors
