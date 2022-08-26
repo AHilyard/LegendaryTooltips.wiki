@@ -8,7 +8,7 @@ If you'd rather just use a standard configuration that works well with vanilla a
 These versions have configuration built-in so you don't need to change anything for it to work.
 
 ### I want more control!
-For additional customization of which items have which borders, you'll need to edit the config file (I recommend you **not** use a noconfig version of Eclectic Trove, as it will apply _before_ changes in the config file, and likely cause confusion). The config file is located in your minecraft "config" directory, which is next to the "mods" directory where you've installed Legendary Tooltips.  Within this directory you will find a file with "legendarytooltips" in the name, for example `legendarytooltips-common.toml` for all recent versions.  
+For additional customization of which items have which borders, you'll need to edit the config file (I recommend you **not** use a noconfig version of Eclectic Trove, as it will apply _before_ changes in the config file, and likely cause confusion). The config file is located in your minecraft `config` directory, which is next to the `mods` directory where you've installed Legendary Tooltips.  Within this directory you will find a file with "legendarytooltips" in the name, for example `legendarytooltips-common.toml` for all recent versions.  
 You will need to use a text editor to modify this file--if you don't know what to use, Notepad is included on Windows and works well.  Open the file with your text editor and then read the following section to understand how to configure:
 
 There are many options available for setting up which custom borders (also called frames) apply to which items.  Follow these steps:
@@ -24,7 +24,7 @@ There are many options available for setting up which custom borders (also calle
 ## Examples
 
 **Setting up entries to determine which items will have which borders:**
-```
+```toml
     [client.custom_borders.definitions]
     	level0_entries = ["!epic"]
     	level1_entries = ["!rare"]
@@ -47,25 +47,50 @@ The above will apply border 0 to all epic rarity items, border 1 to all rare ite
 It will also apply border 3 to any items with "nether" or "Nether" in the name (this is case sensitive so you need to include both capitalized and uncapitalized to catch both), border 7 to all music discs, and border 8 to all enchanted items.
 
 **Setting up border colors:**
+<details>
+  <summary><b>Legendary Tooltips versions before 1.3.0</b></summary>
+
+```toml
+	[client.colors]
+		level0_start_color = 0x996922
+		level0_end_color = 0x5A3A1D
+		level0_bg_color = 0xF0160A00
+		level1_start_color = "#996922"
+		level1_end_color = "#5A3A1D"
+		level1_bg_color = "#F0160A00"
+		level2_start_color = -6723294
+		level2_end_color = -10864099
+		level2_bg_color = -266991104
+		level3_start_color = 4288244002
+		level3_end_color = 4284103197
+		level3_bg_color = 4027976192
+		level4_start_color = "red"
+		level4_end_color = "dark_red"
+		level4_bg_color = "black"
 ```
-    [client.colors]
-    	level0_start_color = 0x996922
-    	level0_end_color = 0x5A3A1D
-    	level0_bg_color = 0xF0160A00
-    	level1_start_color = "#996922"
-    	level1_end_color = "#5A3A1D"
-    	level1_bg_color = "#F0160A00"
-    	level2_start_color = -6723294
-    	level2_end_color = -10864099
-    	level2_bg_color = -266991104
-    	level3_start_color = 4288244002
-    	level3_end_color = 4284103197
-    	level3_bg_color = 4027976192
-    	level4_start_color = "red"
-    	level4_end_color = "dark_red"
-    	level4_bg_color = "black"
+The above partial examples show the five different color formats accepted.  The first four borders (border 0 - 3) are all different representations of the same colors.  The colors used for border 4 are different, and show some of the accepted color names.  The colors accepted for this format are all the built-in Minecraft colors (see below for reference).
+
+</details>
+
+<details>
+  <summary><b>Legendary Tooltips versions 1.3.0+</b></summary>
+
+```toml
+	[client.colors]
+		level0_colors = [0x996922, 0x5A3A1D, 0xF0160A00, 0xF0160A00]
+		level1_colors = ["#996922", "#5A3A1D", "#F0160A00", "#F0160A00"]
+		level2_colors = [-6723294, -10864099, -266991104, -266991104]
+		level3_colors = [4288244002, 4284103197, 4027976192, 4027976192]
+		level4_colors = ["red", "dark_red", "black", "black"]
+		level5_colors = ["chartreuse", "darkorange", "deeppink", "transparent"]
+		level6_colors = ["red+h15", "saddlebrown-v20+s5", "aqua=a220", "turquoise=a235-v20"]
+		level7_colors = ["10_black_gold_orange", "10_orange_black_gold", "20_red_green", "20_red-v20_green-v25"]
+		level8_colors = ["auto", "auto", "auto", "auto"]
 ```
-The above partial example shows the five different color formats accepted.  The first four borders (border 0 - 3) are all different representations of the same colors.  The colors used for border 4 are different, and show some of the accepted color names.  The colors accepted for this format are all the built-in Minecraft colors.  Here they are for reference:
+As of Legendary Tooltips 1.3, colors are now organized in a more compact form, with one line per border.  Up to four colors can be specified in each list, which represents the border start color, border end color, background start color, and background end color.  Any colors not specified will be replaced with a default automatic color.  As of 1.3, the Prism library is used to handle all color definitions, so detailed information can be found on [the Prism documentation wiki](https://github.com/AHilyard/Prism/wiki/Prism-Documentation). In addition to the available definitions provided by Prism, you can also specify "auto", which will automatically grab matching colors from the border image to provide a nice-looking tooltip.
+</details>
+
+### Minecraft Colors
 ```
 dark_red
 red
