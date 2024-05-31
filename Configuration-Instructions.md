@@ -114,28 +114,28 @@ white
 ***
 
 ## Selector Reference
-* Item name - Use item name for vanilla items or include mod name for modded items.  Matches only the item(s) with this exact internal name.
+
+_Note: Legendary Tooltips uses the Iceberg library to handle selectors, the full documentation can be found [here](https://github.com/AHilyard/Iceberg/wiki/Item-Selectors-Documentation).  The following is a truncated list of options._
+
+* **Item name** - Use item name for vanilla items or include mod name for modded items.  Matches only the item(s) with this exact internal name.
 
   Examples: "minecraft:stick", "iron_ore"
-* Tag - $ followed by tag name.  Matches all items with the specified tag.
+* **Tag** - $ followed by tag name.  Matches all items with the specified tag.
 
   Examples: "$forge:stone" or "$planks"
-* Mod name - @ followed by mod identifier.  Matches all items from the specified mod.
+* **Mod name** - @ followed by mod identifier.  Matches all items from the specified mod.
 
   Examples: "@spoiledeggs"
-* Rarity - ! followed by item's rarity.  This is ONLY vanilla rarities.  Matches all items with the specified rarity.
+* **Rarity** - ! followed by item's rarity.  This is ONLY vanilla rarities.  Matches all items with the specified rarity.
 
   Examples: "!uncommon", "!rare", "!epic"
-* Item name color - # followed by color hex code, the hex code must match exactly.  Matches all items where the tooltip's first line (usually the item name) has the specified color.
-
-  Examples: "#23F632"
-* Display name - % followed by any text.  Will match any item with this text in its tooltip display name.  Matches all items where the tooltip's first line contains the specified text.  This is case-sensitive.
+* **Display name** - % followed by any text.  Will match any item with this text in its tooltip display name.  Matches all items where the tooltip's first line contains the specified text.  This is case-sensitive.
 
   Examples: "%Uncommon"
-* Tooltip text - ^ followed by any text.  Will match any item with this text anywhere in the tooltip text (besides the name).  Matches all items where the tooltip's text (not including the first line) contains the specified text.  This is case-sensitive.
+* **Tooltip text** - ^ followed by any text.  Will match any item with this text anywhere in the tooltip text (besides the name).  Matches all items where the tooltip's text (not including the first line) contains the specified text.  This is case-sensitive.
 
   Examples: "^Legendary"
-* NBT tag - & followed by tag name and optional comparator (=, >, <, or !=) and value, in the format <tag><comparator><value> or just <tag>.  Matches all items that have NBT tags that match the specified name and/or value comparison.
+* **NBT tag** - & followed by tag name and optional comparator (=, >, <, or !=) and value, in the format <tag><comparator><value> or just <tag>.  Matches all items that have NBT tags that match the specified name and/or value comparison.
 
   Examples: "&Damage=0", "&Tier>1", "&map!=128", "&Enchantments"
 
